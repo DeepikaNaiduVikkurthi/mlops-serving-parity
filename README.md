@@ -3,7 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/deepikanaiduv/mlops-serving-parity/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/deepikanaiduv/mlops-serving-parity/ci.yml?branch=main&label=CI&style=flat-square" alt="CI" /></a>
+
+ [![CI](https://github.com/DeepikaNaiduVikkurthi/mlops-serving-parity/actions/workflows/ci.yml/badge.svg)](https://github.com/DeepikaNaiduVikkurthi/mlops-serving-parity/actions/workflows/ci.yml)
   <img src="https://img.shields.io/badge/tests-70%20passing-16a34a?style=flat-square" alt="Tests" />
   <img src="https://img.shields.io/badge/coverage-96.76%25-2563eb?style=flat-square" alt="Coverage" />
   <img src="https://img.shields.io/badge/python-3.11%20%7C%203.12-3776ab?style=flat-square" alt="Python" />
