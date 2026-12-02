@@ -104,7 +104,7 @@ def run_three_way_parity_audit(config: ParityConfig, seed: int = 42) -> ParityAu
             serving_val = round(math.log(base_raw), 6)
         elif mode == "batch_drift":
             # Batch SQL job truncates decimals before log1p.
-            batch_val = round(math.log1p(math.floor(base_raw)) + 0.045, 6)
+            batch_val = round(math.log1p(base_raw * 0.92), 6)
             serving_val = round(spec_val + rng.uniform(-0.0002, 0.0002), 6)
         else:
             # Shared upstream bug: both batch and serving drift identically by +0.18!
