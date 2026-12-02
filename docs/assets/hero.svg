@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="60%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect x="48" y="42" width="120" height="5" rx="2.5" fill="url(#acc)"/>
+  <text x="48" y="96" font-family="DejaVu Sans, Arial, sans-serif" font-size="38" font-weight="700" fill="#f8fafc">mlops-serving-parity</text>
+  <text x="48" y="132" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" fill="#cbd5e1">3-Way Feature Parity Referee, SHA-256 GKE Rollout Attestation &amp; Stratified PSI</text>
+  <g transform="translate(48, 172)">
+    <rect width="260" height="106" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+    <text x="18" y="30" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#94a3b8">3-WAY BLAME ATTRIBUTION</text>
+    <text x="18" y="68" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#22c55e">100.00%</text>
+    <text x="18" y="92" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#cbd5e1">vs 0.00% 2-way (24 masked)</text>
+  </g>
+  <g transform="translate(328, 172)">
+    <rect width="260" height="106" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+    <text x="18" y="30" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#94a3b8">GKE CORRUPTED EXPOSURE</text>
+    <text x="18" y="68" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#f59e0b">1,250 -&gt; 0</text>
+    <text x="18" y="92" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#cbd5e1">SHA-256 gate (+13.33% clean)</text>
+  </g>
+  <g transform="translate(608, 172)">
+    <rect width="260" height="106" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+    <text x="18" y="30" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#94a3b8">MIX-SHIFT FALSE ALARMS</text>
+    <text x="18" y="68" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#38bdf8">100.00% -&gt; 0.00%</text>
+    <text x="18" y="92" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#22c55e">100.00% true-drift recall</text>
+  </g>
+  <g transform="translate(888, 172)">
+    <rect width="260" height="106" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+    <text x="18" y="30" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#94a3b8">VERIFIED SUITE</text>
+    <text x="18" y="68" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="700" fill="#f8fafc">70 Tests</text>
+    <text x="18" y="92" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#38bdf8">96.76% line coverage</text>
+  </g>
+</svg>

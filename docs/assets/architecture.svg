@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360">
+  <rect width="1200" height="360" rx="14" fill="#0f172a"/>
+  <text x="40" y="42" font-family="DejaVu Sans, Arial, sans-serif" font-size="20" font-weight="700" fill="#f8fafc">Three-Pillar MLOps Serving Integrity &amp; Attestation Architecture</text>
+  <g transform="translate(40, 74)">
+    <rect width="250" height="112" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+    <text x="16" y="32" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#38bdf8">1. 3-Way Parity Referee</text>
+    <text x="16" y="56" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#e2e8f0">Declarative FeatureSpec</text>
+    <text x="16" y="76" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#e2e8f0">Batch SQL vs Online Pod</text>
+    <text x="16" y="98" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#22c55e">100.00% blame attribution</text>
+  </g>
+  <line x1="290" y1="130" x2="334" y2="130" stroke="#64748b" stroke-width="2.5"/>
+  <polygon points="334,124 346,130 334,136" fill="#64748b"/>
+  <g transform="translate(348, 74)">
+    <rect width="260" height="112" rx="10" fill="#1e293b" stroke="#22c55e" stroke-width="2"/>
+    <text x="16" y="32" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#22c55e">2. SHA-256 GKE Gate</text>
+    <text x="16" y="56" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#e2e8f0">Weight + Schema SHA-256</text>
+    <text x="16" y="76" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#e2e8f0">Readiness Probe Blocking</text>
+    <text x="16" y="98" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#f59e0b">0 unattested reqs (+13.33% s)</text>
+  </g>
+  <line x1="608" y1="130" x2="652" y2="130" stroke="#64748b" stroke-width="2.5"/>
+  <polygon points="652,124 664,130 652,136" fill="#64748b"/>
+  <g transform="translate(666, 74)">
+    <rect width="240" height="112" rx="10" fill="#1e293b" stroke="#f59e0b" stroke-width="2"/>
+    <text x="16" y="32" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#f59e0b">3. Stratified PSI</text>
+    <text x="16" y="56" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#e2e8f0">Stratum-weighted PSI</text>
+    <text x="16" y="76" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#e2e8f0">Benign mix vs true drift</text>
+    <text x="16" y="98" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#22c55e">0.00% FAR / 100.00% recall</text>
+  </g>
+  <line x1="906" y1="130" x2="950" y2="130" stroke="#64748b" stroke-width="2.5"/>
+  <polygon points="950,124 962,130 950,136" fill="#64748b"/>
+  <g transform="translate(964, 74)">
+    <rect width="196" height="112" rx="10" fill="#1e293b" stroke="#a855f7" stroke-width="2"/>
+    <text x="16" y="32" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#c084fc">4. Ledger &amp; Cloud</text>
+    <text x="16" y="56" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#e2e8f0">SQLite Audit Views</text>
+    <text x="16" y="76" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#e2e8f0">MLflow / Vertex AI</text>
+    <text x="16" y="98" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" fill="#94a3b8">AWS SageMaker + UI</text>
+  </g>
+  <g transform="translate(40, 214)">
+    <rect width="1120" height="110" rx="10" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+    <text x="20" y="30" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="700" fill="#f8fafc">Verified Boundaries &amp; Trade-Offs (4 Deterministic Experiments)</text>
+    <text x="20" y="54" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#cbd5e1">Parity: 2-way misses 24 shared-bug masks and gives 0.00% blame attribution; 3-way referee reaches 100.00%.</text>
+    <text x="20" y="76" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#cbd5e1">Rollout: Registry-alias-only exposes 1,250/2,000 reqs (62.50%); SHA-256 gate cuts to 0 at +13.33% clean deploy time.</text>
+    <text x="20" y="98" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" fill="#f59e0b">Surge Velocity: Aggressive S4/U2 cuts deploy time (272.0 s -&gt; 68.0 s) yet amplifies step-1 blast 6.05x (62 -&gt; 375 reqs) without gate.</text>
+  </g>
+</svg>
