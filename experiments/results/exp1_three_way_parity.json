@@ -1,0 +1,17 @@
+{
+  "experiment": "exp1_three_way_parity",
+  "seed": 42,
+  "num_entities": 300,
+  "tolerance": 0.001,
+  "verdict_counts": {
+    "parity_ok": 180,
+    "serving_drift": 54,
+    "batch_drift": 42,
+    "both_drifted": 24
+  },
+  "drifted_entities": 120,
+  "two_way_detected_count": 96,
+  "two_way_silent_masked_count": 24,
+  "two_way_blame_accuracy_pct": 0.0,
+  "referee_blame_accuracy_pct": 100.0
+}

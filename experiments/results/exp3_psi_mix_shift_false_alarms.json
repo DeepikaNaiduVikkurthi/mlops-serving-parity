@@ -1,0 +1,13 @@
+{
+  "experiment": "exp3_psi_mix_shift_false_alarms",
+  "seed": 42,
+  "psi_threshold": 0.2,
+  "benign_mix_windows": 20,
+  "true_drift_windows": 20,
+  "global_false_alarm_rate_pct": 100.0,
+  "stratified_false_alarm_rate_pct": 0.0,
+  "global_true_drift_recall_pct": 100.0,
+  "stratified_true_drift_recall_pct": 100.0,
+  "mean_benign_global_psi": 0.5562,
+  "mean_benign_stratified_psi": 0.0676
+}
