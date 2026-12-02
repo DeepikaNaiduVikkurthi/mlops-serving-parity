@@ -1,0 +1,19 @@
+{
+  "seed": 42,
+  "parity": {
+    "num_entities": 300,
+    "tolerance": 0.001
+  },
+  "rollout": {
+    "replicas": 8,
+    "max_surge": 1,
+    "max_unavailable": 1,
+    "requests_per_step": 500,
+    "attestation_overhead_sec": 4.0,
+    "base_step_sec": 30.0
+  },
+  "drift": {
+    "psi_threshold": 0.20,
+    "num_bins": 10
+  }
+}

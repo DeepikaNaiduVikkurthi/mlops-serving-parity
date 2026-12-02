@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlops-serving-parity"
+version = "1.0.0"
+description = "Three-way training-serving parity referee, SHA-256 GKE rollout attestation, and stratified PSI drift auditor"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+authors = [{name = "Deepika Naidu Vikkurthi", email = "deepika.naiduv@mycvcareer.com"}]
+dependencies = []
+
+[project.optional-dependencies]
+mlops = ["mlflow>=2.12", "google-cloud-aiplatform>=1.48", "boto3>=1.34"]
+app = ["streamlit>=1.32"]
+
+[project.scripts]
+mlops-serving-parity = "mlops_serving_parity.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
